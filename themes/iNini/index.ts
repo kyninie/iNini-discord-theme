@@ -23,7 +23,7 @@ const colors: ThemeColors = {
 			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
 			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
-			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
+			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#000000', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
@@ -59,7 +59,7 @@ const colors: ThemeColors = {
 			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
 			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
-			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
+			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#000000', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
@@ -95,7 +95,7 @@ const colors: ThemeColors = {
 			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
 			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
-			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
+			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#000000', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle

@@ -50,9 +50,9 @@
 			"#c396ec"
 		],
 		"CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT": [
-			"#c396ec",
+			"#000000",
 			"",
-			"#c396ec"
+			"#000000"
 		],
 		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": [
 			"#c396ec",
