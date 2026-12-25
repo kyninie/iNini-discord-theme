@@ -5,7 +5,11 @@
  * @version 2.1.4
  */
 
-@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+@font-face {
+  font-family: "My Diary";
+  src: url("https://raw.githubusercontent.com/kyninie/iNini-discord-theme/main/MyDiary.ttf") format("truetype");
+  font-display: swap;
+}
 
 :root, .theme-dark {
   --background-primary: #171221;
@@ -41,7 +45,8 @@
   --input-background: #241c3a;
   --modal-background: #1e1830;
   --modal-footer-background: #171221;
-  --font-primary: "Nunito", "Whitney", sans-serif;
+  --font-primary: "My Diary", "Whitney", sans-serif;
+  --font-display: "My Diary", "Whitney", sans-serif;
 }
 
 /* Wallpaper: black bunny pattern */
