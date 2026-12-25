@@ -4,7 +4,7 @@
 	"name": "iNini Theme",
 	"description": "A purple and pink colour theme for Valenced.",
 	"author": "nini",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"dependencies": {
 		"valenced.api": {
 			"version": ">=1 <2"
