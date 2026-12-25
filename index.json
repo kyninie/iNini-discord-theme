@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "name": "iNini Themes",
+  "description": "iNini Discord themes for Valenced.",
+  "plugins": {
+    "io.github.kyninie.inini-theme": {
+      "name": "iNini Theme",
+      "description": "A purple and pink colour theme for Valenced.",
+      "author": "nini",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/kyninie/iNini-discord-theme/main/pool/io.github.kyninie.inini-theme@1.0.0.zip",
+          "sha256": "c868a163862cfe078d4098a5666921d93e48977e44df68b966bca26a0c5af1c4",
+          "size": 1092,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
