@@ -65,9 +65,9 @@
 			"#d2d2d729"
 		],
 		"ICON_MUTED": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"ICON_STRONG": [
 			"#9ec7f2",
@@ -100,19 +100,19 @@
 			"#c396ec"
 		],
 		"INTERACTIVE_TEXT_DEFAULT": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT": [
-			"#c396ec",
+			"#d3bdf0",
 			"",
-			"#c396ec"
+			"#d3bdf0"
 		],
 		"MOBILE_TEXT_HEADING_PRIMARY": [
-			"#c396ec",
+			"#d3bdf0",
 			"",
-			"#c396ec"
+			"#d3bdf0"
 		],
 		"REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
 			"#d2d2d729",
@@ -120,24 +120,24 @@
 			"#d2d2d729"
 		],
 		"REDESIGN_CHANNEL_NAME_MUTED_TEXT": [
+			"#d3bdf0",
+			"",
+			"#d3bdf0"
+		],
+		"REDESIGN_CHANNEL_NAME_TEXT": [
 			"#c396ec",
 			"",
 			"#c396ec"
 		],
-		"REDESIGN_CHANNEL_NAME_TEXT": [
-			"#f6adc9",
-			"",
-			"#f6adc9"
-		],
 		"REDESIGN_INPUT_CONTROL_SELECTED": [
-			"#f6adc9",
+			"#ff83b2",
 			"",
-			"#f6adc9"
+			"#ff83b2"
 		],
 		"SWITCH_BACKGROUND_SELECTED_DEFAULT": [
-			"#ef94b5",
+			"#ff83b2",
 			"",
-			"#ef94b5"
+			"#ff83b2"
 		],
 		"TEXT_BRAND": [
 			"#c396ec",
@@ -145,9 +145,9 @@
 			"#c396ec"
 		],
 		"TEXT_DEFAULT": [
-			"#f6adc9",
+			"#e6d9f7",
 			"",
-			"#f6adc9"
+			"#e6d9f7"
 		],
 		"TEXT_FEEDBACK_POSITIVE": [
 			"#e8a2ec",
@@ -160,19 +160,19 @@
 			"#9ec7f2"
 		],
 		"TEXT_MUTED": [
-			"#f6adc9",
+			"#e6d9f7",
 			"",
-			"#f6adc9"
+			"#e6d9f7"
 		],
 		"TEXT_STRONG": [
-			"#c396ec",
+			"#d3bdf0",
 			"",
-			"#c396ec"
+			"#d3bdf0"
 		],
 		"TEXT_SUBTLE": [
-			"#f6adc9",
+			"#e6d9f7",
 			"",
-			"#f6adc9"
+			"#e6d9f7"
 		]
 	},
 	"rawColors": {
