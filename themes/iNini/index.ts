@@ -27,7 +27,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#c396ec', // colours the emoji sheet handle
-			ICON_STRONG: '#c396ec', // colours the channel-type icon beside the title
+			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -35,7 +35,7 @@ const colors: ThemeColors = {
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#c396ec', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#c396ec', // colours conversation names in the Messages list
-			MOBILE_TEXT_HEADING_PRIMARY: '#9ec7f2', // colours the Settings title and the channel name in the...
+			MOBILE_TEXT_HEADING_PRIMARY: '#c396ec', // colours the Settings title and the channel name in the...
 			REDESIGN_BUTTON_TERTIARY_BACKGROUND: '#d2d2d729', // colours tertiary toolbar button backgrounds
 			REDESIGN_CHANNEL_NAME_MUTED_TEXT: '#c396ec', // colours read channel names and Channels & Roles text
 			REDESIGN_CHANNEL_NAME_TEXT: '#f6adc9', // colours unread channel names in the server list
@@ -46,7 +46,7 @@ const colors: ThemeColors = {
 			TEXT_FEEDBACK_POSITIVE: '#e8a2ec', // colours the added update heading and divider
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#f6adc9', // colours trailing Settings details, the chat composer...
-			TEXT_STRONG: '#9ec7f2', // colours primary Settings row labels
+			TEXT_STRONG: '#c396ec', // colours primary Settings row labels
 			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		darker: {
@@ -63,7 +63,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#c396ec', // colours the emoji sheet handle
-			ICON_STRONG: '#c396ec', // colours the channel-type icon beside the title
+			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -71,7 +71,7 @@ const colors: ThemeColors = {
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#c396ec', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#c396ec', // colours conversation names in the Messages list
-			MOBILE_TEXT_HEADING_PRIMARY: '#9ec7f2', // colours the Settings title and the channel name in the...
+			MOBILE_TEXT_HEADING_PRIMARY: '#c396ec', // colours the Settings title and the channel name in the...
 			REDESIGN_BUTTON_TERTIARY_BACKGROUND: '#d2d2d729', // colours tertiary toolbar button backgrounds
 			REDESIGN_CHANNEL_NAME_MUTED_TEXT: '#c396ec', // colours read channel names and Channels & Roles text
 			REDESIGN_CHANNEL_NAME_TEXT: '#f6adc9', // colours unread channel names in the server list
@@ -82,7 +82,7 @@ const colors: ThemeColors = {
 			TEXT_FEEDBACK_POSITIVE: '#e8a2ec', // colours the added update heading and divider
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#f6adc9', // colours trailing Settings details, the chat composer...
-			TEXT_STRONG: '#9ec7f2', // colours primary Settings row labels
+			TEXT_STRONG: '#c396ec', // colours primary Settings row labels
 			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		midnight: {
@@ -99,7 +99,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#c396ec', // colours the emoji sheet handle
-			ICON_STRONG: '#c396ec', // colours the channel-type icon beside the title
+			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -107,7 +107,7 @@ const colors: ThemeColors = {
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#c396ec', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#c396ec', // colours conversation names in the Messages list
-			MOBILE_TEXT_HEADING_PRIMARY: '#9ec7f2', // colours the Settings title and the channel name in the...
+			MOBILE_TEXT_HEADING_PRIMARY: '#c396ec', // colours the Settings title and the channel name in the...
 			REDESIGN_BUTTON_TERTIARY_BACKGROUND: '#d2d2d729', // colours tertiary toolbar button backgrounds
 			REDESIGN_CHANNEL_NAME_MUTED_TEXT: '#c396ec', // colours read channel names and Channels & Roles text
 			REDESIGN_CHANNEL_NAME_TEXT: '#f6adc9', // colours unread channel names in the server list
@@ -118,7 +118,7 @@ const colors: ThemeColors = {
 			TEXT_FEEDBACK_POSITIVE: '#e8a2ec', // colours the added update heading and divider
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#f6adc9', // colours trailing Settings details, the chat composer...
-			TEXT_STRONG: '#9ec7f2', // colours primary Settings row labels
+			TEXT_STRONG: '#c396ec', // colours primary Settings row labels
 			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 	},

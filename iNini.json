@@ -70,9 +70,9 @@
 			"#c396ec"
 		],
 		"ICON_STRONG": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"ICON_SUBTLE": [
 			"#9ec7f2",
@@ -110,9 +110,9 @@
 			"#c396ec"
 		],
 		"MOBILE_TEXT_HEADING_PRIMARY": [
-			"#9ec7f2",
+			"#c396ec",
 			"",
-			"#9ec7f2"
+			"#c396ec"
 		],
 		"REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
 			"#d2d2d729",
@@ -165,9 +165,9 @@
 			"#f6adc9"
 		],
 		"TEXT_STRONG": [
-			"#9ec7f2",
+			"#c396ec",
 			"",
-			"#9ec7f2"
+			"#c396ec"
 		],
 		"TEXT_SUBTLE": [
 			"#f6adc9",
