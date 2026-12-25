@@ -31,7 +31,7 @@ const colors: ThemeColors = {
 			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
-			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
+			INTERACTIVE_ICON_DEFAULT: '#c396ec', // colours the category glyphs and backspace icon
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#9ec7f2', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#e6d9f7', // colours conversation names in the Messages list
@@ -67,7 +67,7 @@ const colors: ThemeColors = {
 			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
-			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
+			INTERACTIVE_ICON_DEFAULT: '#c396ec', // colours the category glyphs and backspace icon
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#9ec7f2', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#e6d9f7', // colours conversation names in the Messages list
@@ -103,7 +103,7 @@ const colors: ThemeColors = {
 			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
-			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
+			INTERACTIVE_ICON_DEFAULT: '#c396ec', // colours the category glyphs and backspace icon
 			INTERACTIVE_TEXT_ACTIVE: '#c396ec', // colours unread channel icons and unread indicators
 			INTERACTIVE_TEXT_DEFAULT: '#9ec7f2', // colours the Settings close control and row chevrons, and...
 			MESSAGES_ITEM_CHANNEL_TEXT_DEFAULT: '#e6d9f7', // colours conversation names in the Messages list
