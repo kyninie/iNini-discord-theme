@@ -30,19 +30,19 @@
 			"#ef94b5"
 		],
 		"CHANNEL_ICON": [
-			"#f6adc9",
+			"#9ec7f2",
 			"",
-			"#f6adc9"
+			"#9ec7f2"
 		],
 		"CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"CHAT_INPUT_ICON_DEFAULT_TINT": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND": [
 			"#c396ec",
@@ -75,9 +75,9 @@
 			"#c396ec"
 		],
 		"ICON_SUBTLE": [
-			"#c396ec",
+			"#9ec7f2",
 			"",
-			"#c396ec"
+			"#9ec7f2"
 		],
 		"INPUT_BORDER_ACTIVE": [
 			"#c396ec",
@@ -90,9 +90,9 @@
 			"#c396ec"
 		],
 		"INTERACTIVE_ICON_DEFAULT": [
-			"#7688ec",
+			"#9ec7f2",
 			"",
-			"#7688ec"
+			"#9ec7f2"
 		],
 		"INTERACTIVE_TEXT_ACTIVE": [
 			"#c396ec",
@@ -155,9 +155,9 @@
 			"#e8a2ec"
 		],
 		"TEXT_LINK": [
-			"#7688ec",
+			"#9ec7f2",
 			"",
-			"#7688ec"
+			"#9ec7f2"
 		],
 		"TEXT_MUTED": [
 			"#f6adc9",
