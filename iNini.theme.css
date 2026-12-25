@@ -1,0 +1,57 @@
+/**
+ * @name iNini
+ * @description Purple main tone, SOUR album purple text, FF83B2 pink accents, light blue links. By nini.
+ * @author nini
+ * @version 2.1.4
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+
+:root, .theme-dark {
+  --background-primary: #171221;
+  --background-secondary: #1e1830;
+  --background-secondary-alt: #241c3a;
+  --background-tertiary: #120e1c;
+  --background-floating: #241c3a;
+  --background-modifier-hover: rgba(195,150,236,0.12);
+  --background-modifier-active: rgba(195,150,236,0.20);
+  --background-modifier-selected: rgba(255,131,178,0.18);
+  --background-mentioned: rgba(255,131,178,0.12);
+  --background-mentioned-hover: rgba(255,131,178,0.18);
+  --text-normal: #e6d9f7;
+  --text-muted: #c9b3e8;
+  --text-link: #9ec7f2;
+  --header-primary: #d3bdf0;
+  --header-secondary: #f6adc9;
+  --interactive-normal: #d3bdf0;
+  --interactive-hover: #f6adc9;
+  --interactive-active: #ff83b2;
+  --interactive-muted: #8f7bb3;
+  --brand-experiment: #c396ec;
+  --brand-experiment-500: #c396ec;
+  --brand-experiment-560: #b07fe0;
+  --brand-experiment-600: #9d68d4;
+  --button-danger-background: #ff83b2;
+  --mention-foreground: #ff83b2;
+  --mention-background: rgba(255,131,178,0.18);
+  --scrollbar-auto-thumb: #c396ec;
+  --scrollbar-auto-track: #1e1830;
+  --scrollbar-thin-thumb: #c396ec;
+  --channeltextarea-background: #241c3a;
+  --input-background: #241c3a;
+  --modal-background: #1e1830;
+  --modal-footer-background: #171221;
+  --font-primary: "Nunito", "Whitney", sans-serif;
+}
+
+/* Wallpaper: black bunny pattern */
+body, #app-mount {
+  background-image: url("https://raw.githubusercontent.com/kyninie/iNini-discord-theme/main/themes/iNini/assets/background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.theme-dark {
+  --background-primary: rgba(23,18,33,0.82);
+  --background-secondary: rgba(30,24,48,0.85);
+  --background-tertiary: rgba(18,14,28,0.88);
+}
