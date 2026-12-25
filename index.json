@@ -8,7 +8,7 @@
 			"description": "A purple, pink and light blue colour theme for Valenced, with SOUR album purple.",
 			"author": "nini",
 			"channels": {
-				"latest": "2.1.1"
+				"latest": "2.1.2"
 			},
 			"versions": {
 				"1.0.0": {
@@ -159,6 +159,22 @@
 					"url": "https://raw.githubusercontent.com/kyninie/iNini-discord-theme/main/pool/io.github.kyninie.inini-theme@2.1.1.zip",
 					"sha256": "3eabea65e87edad44d1afdf0821e8b9c732d26632b26855d7f016bee6045a67f",
 					"size": 145962,
+					"dependencies": {
+						"valenced.api": {
+							"version": ">=1 <2"
+						},
+						"discord": {
+							"version": "*"
+						},
+						"valenced.api.themes": {
+							"version": "*"
+						}
+					}
+				},
+				"2.1.2": {
+					"url": "https://raw.githubusercontent.com/kyninie/iNini-discord-theme/main/pool/io.github.kyninie.inini-theme@2.1.2.zip",
+					"sha256": "9c95be29dbeca9c778e0b42dba8050a072b44b69458c61e6d39f34724f5360a7",
+					"size": 145961,
 					"dependencies": {
 						"valenced.api": {
 							"version": ">=1 <2"

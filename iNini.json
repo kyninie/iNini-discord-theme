@@ -35,14 +35,14 @@
 			"#9ec7f2"
 		],
 		"CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT": [
-			"#9ec7f2",
+			"#c396ec",
 			"",
-			"#9ec7f2"
+			"#c396ec"
 		],
 		"CHAT_INPUT_ICON_DEFAULT_TINT": [
-			"#9ec7f2",
+			"#c396ec",
 			"",
-			"#9ec7f2"
+			"#c396ec"
 		],
 		"CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND": [
 			"#c396ec",
@@ -75,9 +75,9 @@
 			"#f6adc9"
 		],
 		"ICON_SUBTLE": [
-			"#9ec7f2",
+			"#c396ec",
 			"",
-			"#9ec7f2"
+			"#c396ec"
 		],
 		"INPUT_BORDER_ACTIVE": [
 			"#c396ec",

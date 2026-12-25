@@ -20,15 +20,15 @@ const colors: ThemeColors = {
 			BACKGROUND_MOD_STRONG: '#d2d2d729', // fills lower-priority mention count pills and the...
 			BADGE_NOTIFICATION_BACKGROUND: '#ef94b5', // colours the notification badge fill
 			CHANNEL_ICON: '#9ec7f2', // colours channel icons for read channels and Channels & Roles
-			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#9ec7f2', // colours the attachment, gift and microphone icons
-			CHAT_INPUT_ICON_DEFAULT_TINT: '#9ec7f2', // colours the emoji-picker toggle in the composer
+			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
+			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
 			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
 			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
-			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
+			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
 			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
@@ -56,15 +56,15 @@ const colors: ThemeColors = {
 			BACKGROUND_MOD_STRONG: '#d2d2d729', // fills lower-priority mention count pills and the...
 			BADGE_NOTIFICATION_BACKGROUND: '#ef94b5', // colours the notification badge fill
 			CHANNEL_ICON: '#9ec7f2', // colours channel icons for read channels and Channels & Roles
-			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#9ec7f2', // colours the attachment, gift and microphone icons
-			CHAT_INPUT_ICON_DEFAULT_TINT: '#9ec7f2', // colours the emoji-picker toggle in the composer
+			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
+			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
 			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
 			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
-			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
+			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
 			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
@@ -92,15 +92,15 @@ const colors: ThemeColors = {
 			BACKGROUND_MOD_STRONG: '#d2d2d729', // fills lower-priority mention count pills and the...
 			BADGE_NOTIFICATION_BACKGROUND: '#ef94b5', // colours the notification badge fill
 			CHANNEL_ICON: '#9ec7f2', // colours channel icons for read channels and Channels & Roles
-			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#9ec7f2', // colours the attachment, gift and microphone icons
-			CHAT_INPUT_ICON_DEFAULT_TINT: '#9ec7f2', // colours the emoji-picker toggle in the composer
+			CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT: '#c396ec', // colours the attachment, gift and microphone icons
+			CHAT_INPUT_ICON_DEFAULT_TINT: '#c396ec', // colours the emoji-picker toggle in the composer
 			CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND: '#c396ec', // colours the send button when a message draft is present
 			CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT: '#c396ec', // colours the send arrow when a message draft is present
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
 			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
-			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
+			ICON_SUBTLE: '#c396ec', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
 			INTERACTIVE_ICON_DEFAULT: '#9ec7f2', // colours the category glyphs and backspace icon
