@@ -4,7 +4,7 @@
 	"name": "iNini Theme",
 	"description": "A purple, pink and light blue colour theme for Valenced, with SOUR album purple.",
 	"author": "nini",
-	"version": "2.1.0",
+	"version": "2.1.1",
 	"dependencies": {
 		"valenced.api": {
 			"version": ">=1 <2"

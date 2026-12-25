@@ -27,7 +27,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
-			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
+			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -47,7 +47,7 @@ const colors: ThemeColors = {
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#e6d9f7', // colours trailing Settings details, the chat composer...
 			TEXT_STRONG: '#d3bdf0', // colours primary Settings row labels
-			TEXT_SUBTLE: '#e6d9f7', // colours Settings section headings, the chat online...
+			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		darker: {
 			BACKGROUND_BRAND: '#c396ec', // colours the selected Messages button in the server sidebar
@@ -63,7 +63,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
-			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
+			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -83,7 +83,7 @@ const colors: ThemeColors = {
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#e6d9f7', // colours trailing Settings details, the chat composer...
 			TEXT_STRONG: '#d3bdf0', // colours primary Settings row labels
-			TEXT_SUBTLE: '#e6d9f7', // colours Settings section headings, the chat online...
+			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		midnight: {
 			BACKGROUND_BRAND: '#c396ec', // colours the selected Messages button in the server sidebar
@@ -99,7 +99,7 @@ const colors: ThemeColors = {
 			CONTROL_PRIMARY_BACKGROUND_DEFAULT: '#c396ec', // colours the fill of primary buttons
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#d2d2d729', // colours the fill of secondary and tertiary buttons
 			ICON_MUTED: '#9ec7f2', // colours the emoji sheet handle
-			ICON_STRONG: '#9ec7f2', // colours the channel-type icon beside the title
+			ICON_STRONG: '#f6adc9', // colours the channel-type icon beside the title
 			ICON_SUBTLE: '#9ec7f2', // colours the back and search icons in this header
 			INPUT_BORDER_ACTIVE: '#c396ec', // colours the outline of a focused text input
 			INTERACTIVE_BACKGROUND_ACTIVE: '#c396ec', // colours the selected emoji-category highlight
@@ -119,7 +119,7 @@ const colors: ThemeColors = {
 			TEXT_LINK: '#9ec7f2', // colours the Learn more link in the Family Centre...
 			TEXT_MUTED: '#e6d9f7', // colours trailing Settings details, the chat composer...
 			TEXT_STRONG: '#d3bdf0', // colours primary Settings row labels
-			TEXT_SUBTLE: '#e6d9f7', // colours Settings section headings, the chat online...
+			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 	},
 	raw: {

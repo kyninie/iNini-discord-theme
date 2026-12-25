@@ -70,9 +70,9 @@
 			"#9ec7f2"
 		],
 		"ICON_STRONG": [
-			"#9ec7f2",
+			"#f6adc9",
 			"",
-			"#9ec7f2"
+			"#f6adc9"
 		],
 		"ICON_SUBTLE": [
 			"#9ec7f2",
@@ -170,9 +170,9 @@
 			"#d3bdf0"
 		],
 		"TEXT_SUBTLE": [
-			"#e6d9f7",
+			"#f6adc9",
 			"",
-			"#e6d9f7"
+			"#f6adc9"
 		]
 	},
 	"rawColors": {
