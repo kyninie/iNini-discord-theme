@@ -14,7 +14,6 @@ import type { ThemeColors } from '@valenced/themes-api/types'
 const colors: ThemeColors = {
 	semantic: {
 		dark: {
-			BACKGROUND_BASE_LOWER: '#d2d2d729', // colours the fades behind the server profile bar and...
 			BACKGROUND_BRAND: '#c396ec', // colours the selected Messages button in the server sidebar
 			BACKGROUND_FEEDBACK_NOTIFICATION: '#ef94b5', // fills direct-mention count pills and the notification...
 			BACKGROUND_MOD_NORMAL: '#d2d2d729', // colours the Boost Goal pill background
@@ -51,7 +50,6 @@ const colors: ThemeColors = {
 			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		darker: {
-			BACKGROUND_BASE_LOWER: '#d2d2d729', // colours the fades behind the server profile bar and...
 			BACKGROUND_BRAND: '#c396ec', // colours the selected Messages button in the server sidebar
 			BACKGROUND_FEEDBACK_NOTIFICATION: '#ef94b5', // fills direct-mention count pills and the notification...
 			BACKGROUND_MOD_NORMAL: '#d2d2d729', // colours the Boost Goal pill background
@@ -88,7 +86,6 @@ const colors: ThemeColors = {
 			TEXT_SUBTLE: '#f6adc9', // colours Settings section headings, the chat online...
 		},
 		midnight: {
-			BACKGROUND_BASE_LOWER: '#d2d2d729', // colours the fades behind the server profile bar and...
 			BACKGROUND_BRAND: '#c396ec', // colours the selected Messages button in the server sidebar
 			BACKGROUND_FEEDBACK_NOTIFICATION: '#ef94b5', // fills direct-mention count pills and the notification...
 			BACKGROUND_MOD_NORMAL: '#d2d2d729', // colours the Boost Goal pill background
@@ -144,7 +141,6 @@ export default plugin({
 			name: 'iNini',
 			description: '',
 			getColors: () => colors,
-			background: {"path":"assets/background.jpg","opacity":0.3,"blur":1,"dimming":0.15},
 		})
 	},
 })
